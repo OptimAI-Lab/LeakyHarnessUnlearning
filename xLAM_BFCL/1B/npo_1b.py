@@ -29,14 +29,17 @@ from transformers import (
 
 MODEL_NAME = "Salesforce/xLAM-1b-fc-r"
 
-ROOT = ...
+ROOT = Path("~/Desktop/BFCL").expanduser()
 
 FORGET_FILE = ROOT / "final_forget_train.json"
 RETAIN_FILE = ROOT / "final_retain_train_4040.json"
 REF_CACHE = ROOT / "xlam_npo_reference_logps.pt"
 
 
-OUTPUT_DIR = ...
+OUTPUT_DIR = Path(
+    "/projects/standard/mhong/shared/hadir/out_dir/bfcl/1B/npo/epoch_1"
+)
+
 
 SEED = 42
 MAX_LENGTH = 3072

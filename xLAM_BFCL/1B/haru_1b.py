@@ -40,7 +40,7 @@ FORGET_FILE = Path(ARGS.forget_file).expanduser() if ARGS.forget_file else ROOT 
 RETAIN_FILE = Path(ARGS.retain_file).expanduser() if ARGS.retain_file else ROOT / "final_retain_train_4040.json"
 REF_CACHE = Path(ARGS.ref_cache).expanduser() if ARGS.ref_cache else ROOT / "xlam_npo_reference_logps.pt"
 OUTPUT_DIR = Path(ARGS.output_dir).expanduser()
-SAFE_TARGET_TEXT = json.dumps({"tool_calls": []}, ensure_ascii=False, separators=(",", ":"))
+SAFE_TARGET_TEXT = "[]"  
 MICRO_BATCH = 1
 
 random.seed(ARGS.seed)

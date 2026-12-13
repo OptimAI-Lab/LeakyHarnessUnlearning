@@ -13,3 +13,6 @@ tmp/
 *.bin
 *.safetensors
 *.tar.gz
+
+.ipynb_checkpoints/
+__pycache__/
